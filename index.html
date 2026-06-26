@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>고객센터 전화 연결</title>
+    <style>
+        body { text-align: center; padding-top: 50px; font-family: sans-serif; }
+        .fallback-button {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 15px 30px;
+            background-color: #28a745;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+    </style>
+    <script>
+        window.onload = function() {
+            // 연결할 고객센터 전화번호
+            var phoneNumber = "062-604-8000";
+            
+            window.location.href = "tel:" + phoneNumber;
+        };
+    </script>
+</head>
+<body>
+
+    <h2>고객센터 전화 연결을 시도하고 있습니다...</h2>
+    <p>보안 설정에 의해 다이얼 화면으로 넘어가지 않는다면,<br>아래 버튼을 직접 눌러주세요.</p>
+    
+    <a href="tel:062-604-8000" class="fallback-button">수동으로 통화 연결하기</a>
+
+</body>
+</html>
